@@ -4,7 +4,8 @@
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("Hello");
+            Console.WriteLine("Привіт, світ!");
+            Console.WriteLine("Виконав студент: Замєсов Олександр Ігорович");
         }
     }
 }
